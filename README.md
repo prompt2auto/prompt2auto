@@ -1,7 +1,15 @@
 ## Hi there 👋
 
+Here are some useful resources for the project:
+
+* 🔗 **[Project Page](https://prompt2auto.github.io)** – Overview, contributions, and results
+* 💻 **[Code Repository](https://prompt2auto.github.io)** – Source code and implementation details
+* 📊 **[Training Dataset](https://prompt2auto.github.io)** – Data used for model training
+
+Let us know if you have any questions or feedback!
+
 <!--
-**prompt2auto/prompt2auto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SafeFlowMatching/SafeFlowMatching** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
